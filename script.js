@@ -187,7 +187,7 @@ event1: {
 title: "Syahirah's Birthday Party",
 category: "EVENT COLLECTION",
 pages: [
-"images/event11.jpg",
+"images/event11.JPG",
 "images/event12.jpeg",
 "images/event13.jpg"
 ]

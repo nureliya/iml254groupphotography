@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Misenja | Packages</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- GOOGLE FONTS -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="backgroundMusic" loop>
+<source src="audio/bnd.mp3" type="audio/mpeg">
+</audio>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+<a href="index.html" class="logo">misenja<span>.</span></a>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+<nav class="nav-links" id="navLinks">
+
+<a href="index.html" data-en="Home" data-ms="Utama">Home</a>
+
+<a href="about.html" data-en="About" data-ms="Tentang">About</a>
+
+<a href="portfolio.html" data-en="Portfolio" data-ms="Portfolio">Portfolio</a>
+
+<a href="packages.html" class="active" data-en="Packages" data-ms="Pakej">Packages</a>
+
+<a href="calendar.html" data-en="Calendar" data-ms="Kalendar">Calendar</a>
+
+<a href="contact.html" data-en="Contact" data-ms="Hubungi">Contact</a>
+
+<a href="group.html">Group Members</a>
+
+<div class="language-switch">
+<button class="lang-btn active" id="engBtn">ENG</button>
+<span>|</span>
+<button class="lang-btn" id="bmBtn">BM</button>
+</div>
+
+</nav>
+</header>
+
+
+<!-- PACKAGES HERO -->
+<section class="packages-hero">
+
+<div class="packages-hero-content reveal">
+
+<p class="eyebrow" data-en="FIND YOUR PERFECT PACKAGE" data-ms="PILIH PAKEJ YANG SESUAI">FIND YOUR PERFECT PACKAGE</p>
+
+<h1>
+<span data-en="Every Moment" data-ms="Setiap Detik">Every Moment</span><br>
+<em data-en="Deserves to Be Kept." data-ms="Wajar Diabadikan.">Deserves to Be Kept.</em>
+</h1>
+
+<p data-en="Explore our photography packages and find the perfect way to capture your special moments with Misenja." data-ms="Terokai pakej fotografi kami dan temui pilihan terbaik untuk merakam detik istimewa anda bersama Misenja.">
+Explore our photography packages and find the perfect way to capture your special moments with Misenja.
+</p>
+
+</div>
+
+</section>
+
+<!-- VIDEO INTRODUCTION -->
+<section class="packages-video section-padding reveal">
+
+<div class="packages-video-heading">
+
+<p class="eyebrow" data-en="A CLOSER LOOK" data-ms="KENALI DENGAN LEBIH DEKAT">A CLOSER LOOK</p>
+
+<h2>
+<span data-en="Discover Our" data-ms="Kenali">Discover Our</span><br>
+<em data-en="Photography Packages." data-ms="Pakej Fotografi Kami.">Photography Packages.</em>
+</h2>
+
+<p data-en="Get to know our photography services, package details and pricing through this short introduction." data-ms="Kenali perkhidmatan fotografi, butiran pakej dan harga kami melalui video pengenalan ringkas ini.">
+Get to know our photography services, package details and pricing through this short introduction.
+</p>
+
+</div>
+
+<div class="packages-video-container">
+
+<div class="custom-video-player">
+
+<video id="packagesVideo">
+<source src="video/packages_eng.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+<button class="custom-play-btn" id="videoPlayBtn" aria-label="Play video">
+▶
+</button>
+
+<div class="video-controls">
+
+<button id="videoToggle" aria-label="Play video">▶</button>
+
+<span id="videoCurrentTime">0:00</span>
+
+<input type="range" id="videoProgress" value="0" min="0" max="100">
+
+<span id="videoDuration">0:00</span>
+
+<button id="videoMute" aria-label="Mute video">♪</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PACKAGE DETAILS -->
+<section class="package-details section-padding reveal">
+
+<div class="package-details-heading">
+
+<p class="eyebrow" data-en="MADE FOR YOUR MOMENTS" data-ms="DIREKA UNTUK DETIK ANDA">MADE FOR YOUR MOMENTS</p>
+
+<h2>
+<span data-en="Explore Our" data-ms="Terokai">Explore Our</span><br>
+<em data-en="Packages." data-ms="Pakej Kami.">Packages.</em>
+</h2>
+
+<p data-en="From intimate celebrations to meaningful milestones, discover a photography package that suits your occasion." data-ms="Daripada sambutan kecil hingga detik penting dalam kehidupan, temui pakej fotografi yang sesuai untuk majlis anda.">
+From intimate celebrations to meaningful milestones, discover a photography package that suits your occasion.
+</p>
+
+</div>
+
+<div class="photography-package-grid">
+
+<!-- SANDING -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">01</span>
+<h3 data-en="Wedding Reception" data-ms="Majlis Persandingan">Wedding Reception</h3>
+
+<p class="package-photo-count" data-en="200–400 Edited Photos" data-ms="200–400 Gambar Siap Diedit">200–400 Edited Photos</p>
+
+<ul>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 1–4 weeks" data-ms="Anggaran siap: 1–4 minggu">Estimated delivery: 1–4 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="3–4 Hours" data-ms="3–4 Jam">3–4 Hours</span> <strong>RM550</strong></p>
+<p><span data-en="5–6 Hours" data-ms="5–6 Jam">5–6 Hours</span> <strong>RM650</strong></p>
+</div>
+
+<a href="calendar.html?package=Sanding" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+
+<!-- NIKAH / TUNANG -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">02</span>
+<h3 data-en="Solemnisation / Engagement" data-ms="Nikah / Tunang">Solemnisation / Engagement</h3>
+
+<p class="package-photo-count" data-en="200–400 Edited Photos" data-ms="200–400 Gambar Siap Diedit">200–400 Edited Photos</p>
+
+<ul>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 1–3 weeks" data-ms="Anggaran siap: 1–3 minggu">Estimated delivery: 1–3 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="3–4 Hours" data-ms="3–4 Jam">3–4 Hours</span> <strong>RM450</strong></p>
+<p><span data-en="5–6 Hours" data-ms="5–6 Jam">5–6 Hours</span> <strong>RM550</strong></p>
+</div>
+
+<a href="calendar.html?package=Nikah%20%2F%20Tunang" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+
+<!-- KOMBO -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">03</span>
+<h3 data-en="Combination Package" data-ms="Pakej Kombo">Combination Package</h3>
+
+<p class="package-photo-count" data-en="400–600 Edited Photos" data-ms="400–600 Gambar Siap Diedit">400–600 Edited Photos</p>
+
+<ul>
+<li data-en="Sanding & Nikah" data-ms="Sanding & Nikah">Sanding & Nikah</li>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 2–4 weeks" data-ms="Anggaran siap: 2–4 minggu">Estimated delivery: 2–4 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="3–4 Hours Each Event" data-ms="3–4 Jam Setiap Majlis">3–4 Hours Each Event</span> <strong>RM900</strong></p>
+</div>
+
+<a href="calendar.html?package=Kombo" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+
+<!-- CONVO SOLO / DUO -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">04</span>
+<h3 data-en="Graduation (Solo / Duo)" data-ms="Konvokesyen (Solo / Duo)">Convo (Solo / Duo)</h3>
+
+<p class="package-photo-count" data-en="50–80 Photos" data-ms="50–80 Gambar">50–80 Photos</p>
+
+<ul>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 1–2 weeks" data-ms="Anggaran siap: 1–2 minggu">Estimated delivery: 1–2 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="1 Hour" data-ms="1 Jam">1 Hour</span> <strong>RM150</strong></p>
+<p><span data-en="2 Hours" data-ms="2 Jam">2 Hours</span> <strong>RM250</strong></p>
+</div>
+
+<a href="calendar.html?package=Convo%20(Solo%20%2F%20Duo)" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+
+<!-- CONVO GROUP -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">05</span>
+<h3 data-en="Graduation (Group Below 8)" data-ms="Konvokesyen (Kumpulan Bawah 8 Orang)">Convo (Group Below 8)</h3>
+
+<p class="package-photo-count" data-en="100–300 Edited Photos" data-ms="100–300 Gambar Siap Diedit">100–300 Edited Photos</p>
+
+<ul>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 1–3 weeks" data-ms="Anggaran siap: 1–3 minggu">Estimated delivery: 1–3 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="2 Hours" data-ms="2 Jam">2 Hours</span> <strong>RM350</strong></p>
+<p><span data-en="3 Hours" data-ms="3 Jam">3 Hours</span> <strong>RM450</strong></p>
+</div>
+
+<a href="calendar.html?package=Convo%20(Group%20Below%208)" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+
+<!-- EVENTS -->
+<div class="photography-package-card reveal">
+
+<span class="package-number">06</span>
+<h3 data-en="Events / Birthday Party" data-ms="Acara / Majlis Hari Jadi">Events / Birthday Party</h3>
+
+<p class="package-photo-count" data-en="200–500 Edited Photos" data-ms="200–500 Gambar Siap Diedit">200–500 Edited Photos</p>
+
+<ul>
+<li data-en="Delivered via Google Drive" data-ms="Dihantar melalui Google Drive">Delivered via Google Drive</li>
+<li data-en="Estimated delivery: 2–4 weeks" data-ms="Anggaran siap: 2–4 minggu">Estimated delivery: 2–4 weeks</li>
+</ul>
+
+<div class="package-prices">
+<p><span data-en="2 Hours" data-ms="2 Jam">2 Hours</span> <strong>RM450</strong></p>
+<p><span data-en="3 Hours" data-ms="3 Jam">3 Hours</span> <strong>RM550</strong></p>
+</div>
+
+<a href="calendar.html?package=Events%20%2F%20Birthday%20Party" class="package-book-btn" data-en="Book This Package" data-ms="Tempah Pakej Ini">Book This Package</a>
+
+</div>
+
+</div>
+</section>
+
+
+
+<!-- ALBUM ADD-ONS -->
+<section class="album-section section-padding reveal">
+
+<div class="package-details-heading">
+
+<p class="eyebrow" data-en="MAKE YOUR MEMORIES LAST" data-ms="ABADIKAN KENANGAN ANDA">MAKE YOUR MEMORIES LAST</p>
+
+<h2>
+<span data-en="Beautiful Albums," data-ms="Album yang Indah,">Beautiful Albums,</span><br>
+<em data-en="Timeless Memories." data-ms="Kenangan Sepanjang Zaman.">Timeless Memories.</em>
+</h2>
+
+<p data-en="Preserve your favourite moments in a beautifully crafted photo album." data-ms="Abadikan detik kegemaran anda dalam album foto yang direka dengan indah.">Preserve your favourite moments in a beautifully crafted photo album.</p>
+
+<p class="album-click-hint" data-en="Click on an album to view its details." data-ms="Klik pada album untuk melihat butirannya.">Click on an album to view its details.</p>
+
+</div>
+
+<div class="package-album-container">
+
+<div class="package-album-card reveal" onclick="openAlbumPreview('monograph')">
+
+<div class="package-album-cover monograph-cover">
+<span>MISENJA PHOTOBOOK</span>
+<h3>Mónograph</h3>
+<small data-en="PREMIUM COLLECTION" data-ms="KOLEKSI PREMIUM">PREMIUM COLLECTION</small>
+</div>
+
+<div class="package-album-info">
+<h3>Mónograph</h3>
+<p class="package-album-price">RM240</p>
+<p data-en="8.5 × 11 inches · Landscape" data-ms="8.5 × 11 inci · Melintang">8.5 × 11 inches · Landscape</p>
+</div>
+
+</div>
+
+
+<div class="package-album-card reveal" onclick="openAlbumPreview('memoir')">
+
+<div class="package-album-cover memoire-cover">
+<span>MISENJA PHOTOBOOK</span>
+<h3>Mémoire</h3>
+<small data-en="CLASSIC COLLECTION" data-ms="KOLEKSI KLASIK">CLASSIC COLLECTION</small>
+</div>
+
+<div class="package-album-info">
+<h3>Mémoire</h3>
+<p class="package-album-price">RM160</p>
+<p data-en="8.5 × 11 inches · Landscape" data-ms="8.5 × 11 inci · Melintang">8.5 × 11 inches · Landscape</p>
+</div>
+
+</div>
+
+
+<div class="package-album-card reveal" onclick="openAlbumPreview('mzine')">
+
+<div class="package-album-cover mzine-cover">
+<span>MISENJA PHOTOBOOK</span>
+<h3>M'Zine</h3>
+<small data-en="MINI COLLECTION" data-ms="KOLEKSI MINI">MINI COLLECTION</small>
+</div>
+
+<div class="package-album-info">
+<h3>M'Zine</h3>
+<p class="package-album-price">RM100</p>
+<p data-en="6 × 8 inches · Landscape" data-ms="6 × 8 inci · Melintang">6 × 8 inches · Landscape</p>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- ALBUM PREVIEW MODAL -->
+<div class="album-modal" id="albumModal">
+
+<div class="album-modal-content">
+
+<button class="album-modal-close" onclick="closeAlbumPreview()">×</button>
+
+<p class="eyebrow">MISENJA PHOTOBOOK</p>
+
+<h2 id="modalAlbumName"></h2>
+
+<h3 id="modalAlbumPrice"></h3>
+
+<p id="modalAlbumDescription"></p>
+
+<ul id="modalAlbumSpecs"></ul>
+
+</div>
+
+</div>
+
+
+<!-- TERMS AND CONDITIONS -->
+<section class="package-terms section-padding reveal">
+
+<div class="package-terms-content">
+
+<p class="eyebrow" data-en="BEFORE YOU BOOK" data-ms="SEBELUM MEMBUAT TEMPAHAN">BEFORE YOU BOOK</p>
+
+<h2>
+<span data-en="A Few Things" data-ms="Beberapa Perkara">A Few Things</span><br>
+<em data-en="To Know." data-ms="Untuk Diketahui.">To Know.</em>
+</h2>
+
+<p class="terms-intro" data-en="Please take a moment to review our terms and conditions before making a booking." data-ms="Sila luangkan sedikit masa untuk membaca terma dan syarat kami sebelum membuat tempahan.">
+Please take a moment to review our terms and conditions before making a booking.
+</p>
+
+<div class="terms-list">
+
+<div class="term-item">
+<span>01</span>
+<p data-en="A RM50 deposit is required to secure your booking date. The deposit is non-refundable."
+data-ms="Deposit RM50 diperlukan untuk mengunci tarikh tempahan. Deposit tidak akan dikembalikan.">
+A RM50 deposit is required to secure your booking date. The deposit is non-refundable.
+</p>
+</div>
+
+<div class="term-item">
+<span>02</span>
+<p data-en="Transportation charges are separate and depend on the location."
+data-ms="Caj pengangkutan dikenakan secara berasingan mengikut lokasi.">
+Transportation charges are separate and depend on the location.
+</p>
+</div>
+
+<div class="term-item">
+<span>03</span>
+<p data-en="Additional time is charged at RM100 per hour."
+data-ms="Caj tambahan masa ialah RM100 sejam.">
+Additional time is charged at RM100 per hour.
+</p>
+</div>
+
+<div class="term-item">
+<span>04</span>
+<p data-en="Google Drive files will be deleted after 6 months."
+data-ms="Fail Google Drive akan dipadam selepas 6 bulan.">
+Google Drive files will be deleted after 6 months.
+</p>
+</div>
+
+<div class="term-item">
+<span>05</span>
+<p data-en="A short outdoor session is included if it is within the session duration and the location is nearby."
+data-ms="Sesi outdoor ringkas disertakan jika masih dalam tempoh masa sesi dan lokasi berdekatan.">
+A short outdoor session is included if it is within the session duration and the location is nearby.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-top">
+<div>
+<a href="index.html" class="footer-logo">misenja<span>.</span></a>
+<p data-en="Every moment has a story worth keeping." data-ms="Setiap detik mempunyai kisah yang berharga untuk disimpan.">Every moment has a story worth keeping.</p>
+</div>
+
+<div class="footer-links">
+<a href="index.html" data-en="Home" data-ms="Utama">Home</a>
+<a href="about.html" data-en="About" data-ms="Tentang">About</a>
+<a href="portfolio.html" data-en="Portfolio" data-ms="Portfolio">Portfolio</a>
+<a href="packages.html" data-en="Packages" data-ms="Pakej">Packages</a>
+<a href="calendar.html" data-en="Calendar" data-ms="Kalendar">Calendar</a>
+<a href="contact.html" data-en="Contact" data-ms="Hubungi">Contact</a>
+<a href="group.html">Group Members</a>
+</div>
+</div>
+
+<div class="footer-bottom">
+<span>© 2026 Misenja. All rights reserved.</span>
+<span data-en="MADE WITH CARE & CREATIVITY." data-ms="DIHASILKAN DENGAN TELITI & KREATIVITI.">MADE WITH CARE & CREATIVITY.</span>
+</div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

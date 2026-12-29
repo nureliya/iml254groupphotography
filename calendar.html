@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Misenja | Booking Calendar</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+
+<a href="index.html" class="logo">misenja<span>.</span></a>
+
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+<nav class="nav-links" id="navLinks">
+
+<a href="index.html" data-en="Home" data-ms="Utama">Home</a>
+
+<a href="about.html" data-en="About" data-ms="Tentang">About</a>
+
+<a href="portfolio.html" data-en="Portfolio" data-ms="Portfolio">Portfolio</a>
+
+<a href="packages.html" data-en="Packages" data-ms="Pakej">Packages</a>
+
+<a href="calendar.html" class="active" data-en="Calendar" data-ms="Kalendar">Calendar</a>
+
+<a href="contact.html" data-en="Contact" data-ms="Hubungi">Contact</a>
+
+<a href="group.html">Group Members</a>
+
+<div class="language-switch">
+<button class="lang-btn active" id="engBtn">ENG</button>
+<span>|</span>
+<button class="lang-btn" id="bmBtn">BM</button>
+</div>
+
+</nav>
+</header>
+
+
+
+<!-- BOOKING HERO -->
+<section class="booking-hero">
+
+<div class="booking-hero-content reveal">
+
+<p class="eyebrow" data-en="LET'S MAKE IT MEMORABLE" data-ms="JADIKAN IA KENANGAN INDAH">LET'S MAKE IT MEMORABLE</p>
+
+<h1>
+<span data-en="Your Moments," data-ms="Detik Anda,">Your Moments,</span><br>
+<em data-en="Our Calendar." data-ms="Kalendar Kami.">Our Calendar.</em>
+</h1>
+
+<p data-en="Planning something special? Check our availability and let us know the details of your occasion." data-ms="Merancang sesuatu yang istimewa? Semak ketersediaan tarikh kami dan kongsikan butiran majlis anda.">
+Planning something special? Check our availability and let us know the details of your occasion.
+</p>
+
+</div>
+
+<div class="booking-hero-image reveal">
+<img src="images3/moon.jpg" alt="Moon photography">
+</div>
+
+</section>
+
+
+<!-- BOOKING CALENDAR -->
+<section class="booking-calendar">
+
+<div class="calendar-heading reveal">
+
+<p class="eyebrow" data-en="FIND YOUR DATE" data-ms="PILIH TARIKH ANDA">FIND YOUR DATE</p>
+
+<h2>
+<span data-en="Check Our" data-ms="Semak">Check Our</span>
+<em data-en="Availability." data-ms="Ketersediaan Kami.">Availability.</em>
+</h2>
+
+<p data-en="Select your preferred date to discover the moon phase of that night." data-ms="Pilih tarikh pilihan anda untuk mengetahui fasa bulan pada malam tersebut.">Select your preferred date to discover the moon phase of that night.</p>
+
+</div>
+
+<!-- CALENDAR MONTH NAVIGATION -->
+
+<div class="calendar-header reveal">
+
+<button type="button" id="prevMonth">
+    &#8592;
+</button>
+
+<h3 id="calendarMonth"></h3>
+
+<button type="button" id="nextMonth">
+    &#8594;
+</button>
+
+</div>
+
+<div class="calendar-weekdays reveal">
+<span data-en="Sun" data-ms="Ahd">Sun</span>
+<span data-en="Mon" data-ms="Isn">Mon</span>
+<span data-en="Tue" data-ms="Sel">Tue</span>
+<span data-en="Wed" data-ms="Rab">Wed</span>
+<span data-en="Thu" data-ms="Kha">Thu</span>
+<span data-en="Fri" data-ms="Jum">Fri</span>
+<span data-en="Sat" data-ms="Sab">Sat</span>
+</div>
+
+<div class="calendar-days reveal" id="calendarDays"></div>
+<!-- CALENDAR LEGEND -->
+<div class="calendar-legend reveal">
+
+<div class="legend-item">
+<span class="legend-dot booked-dot"></span>
+<p data-en="Booked" data-ms="Ditempah">Booked</p>
+</div>
+
+<div class="legend-item">
+<span class="legend-dot unavailable-dot"></span>
+<p data-en="Not Available" data-ms="Tidak Tersedia">Not Available</p>
+</div>
+
+<div class="legend-item">
+<span class="legend-dot hot-dot"></span>
+<p data-en="Hot Date" data-ms="Tarikh Popular">Hot Date</p>
+</div>
+
+<div class="legend-item">
+<span class="legend-dot tentative-dot"></span>
+<p data-en="Tentative" data-ms="Dalam Pertimbangan">Tentative</p>
+</div>
+
+</div>
+
+<!-- MOON PHASE PREVIEW -->
+<div class="moon-phase-preview reveal" id="moonPhasePreview">
+
+<div class="moon-phase-image">
+<img src="images3/moon.jpg" id="moonPhaseImage" alt="Moon phase">
+</div>
+
+<div class="moon-phase-info">
+
+<p class="eyebrow" data-en="YOUR SELECTED NIGHT" data-ms="MALAM PILIHAN ANDA">YOUR SELECTED NIGHT</p>
+
+<h3 id="selectedMoonDate">Selected Date</h3>
+
+<h2 id="moonPhaseName">Waxing Crescent</h2>
+
+<p id="moonPhaseDescription" data-en="Discover the moon phase of your selected night." data-ms="Ketahui fasa bulan pada malam pilihan anda.">
+Discover the moon phase of your selected night.
+</p>
+
+<p id="bookingStatusMessage"></p>
+
+<a href="contact.html#enquiryForm" class="continue-booking-btn" data-en="Continue to Booking" data-ms="Teruskan Tempahan">
+    Continue to Booking
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+<div class="footer-top">
+<div>
+<a href="index.html" class="footer-logo">misenja<span>.</span></a>
+<p data-en="Every moment has a story worth keeping." data-ms="Setiap detik mempunyai kisah yang berharga untuk disimpan.">Every moment has a story worth keeping.</p>
+</div>
+
+<div class="footer-links">
+<a href="index.html" data-en="Home" data-ms="Utama">Home</a>
+<a href="about.html" data-en="About" data-ms="Tentang">About</a>
+<a href="portfolio.html" data-en="Portfolio" data-ms="Portfolio">Portfolio</a>
+<a href="packages.html" data-en="Packages" data-ms="Pakej">Packages</a>
+<a href="calendar.html" data-en="Calendar" data-ms="Kalendar">Calendar</a>
+<a href="contact.html" data-en="Contact" data-ms="Hubungi">Contact</a>
+<a href="group.html">Group Members</a>
+</div>
+</div>
+
+<div class="footer-bottom">
+<span>© 2026 Misenja. All rights reserved.</span>
+<span data-en="MADE WITH CARE & CREATIVITY." data-ms="DIHASILKAN DENGAN TELITI & KREATIVITI.">MADE WITH CARE & CREATIVITY.</span>
+</div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
